@@ -624,7 +624,15 @@
     "id": 1796129425626,
     "name": "Megaentradas",
     "icon": "📁",
-    "subfolders": [],
+    "subfolders": [
+      {
+        "id": 1796129434695,
+        "name": "Mejoras",
+        "icon": "📁",
+        "subfolders": [],
+        "tasks": []
+      }
+    ],
     "tasks": []
   }
 ]
