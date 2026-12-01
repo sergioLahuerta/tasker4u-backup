@@ -237,6 +237,14 @@
     "name": "Tasker4u",
     "tasks": [
       {
+        "id": 1796129545734,
+        "text": "No sé eliminan Carpetas",
+        "done": false,
+        "dueDate": null,
+        "createdAt": "2026-12-01T12:52:25.734Z",
+        "completedAt": null
+      },
+      {
         "id": 1793727154560,
         "text": "TAB BAR con calendario y lista de carpetas y tareas para que por defecto al entrar a la app te salga el calendario y tú apretando te cree una tarea en esa franja horaria de ese día poniendo tu el nombre y posible descripcion",
         "done": false,
