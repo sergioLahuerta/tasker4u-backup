@@ -629,7 +629,15 @@
         "id": 1796129434695,
         "name": "Mejoras",
         "icon": "📁",
-        "subfolders": [],
+        "subfolders": [
+          {
+            "id": 1796129492382,
+            "name": "Mejorar responsive en movil, cambiar disposición header",
+            "icon": "📁",
+            "subfolders": [],
+            "tasks": []
+          }
+        ],
         "tasks": []
       },
       {
